@@ -1,8 +1,3 @@
-// ============================================================
-//  Aplicacion.h  -  los menus y las acciones del usuario
-//  (antes eran funciones sueltas; ahora son metodos de una clase
-//   que POSEE la Agenda: encapsulamiento)
-// ============================================================
 #ifndef APLICACION_H
 #define APLICACION_H
 
