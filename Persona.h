@@ -1,8 +1,3 @@
-// ============================================================
-//  Persona.h  -  CLASE ABSTRACTA con herencia (Temas 5 y 6)
-//  Persona hereda de Registro y agrega otro metodo virtual puro:
-//  encabezado(). Quien herede de Persona debe escribir los dos.
-// ============================================================
 #ifndef PERSONA_H
 #define PERSONA_H
 
