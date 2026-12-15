@@ -1,7 +1,3 @@
-// ============================================================
-//  Estudiante.h  -  hereda de Persona (que hereda de Registro)
-//  Cadena de herencia:  Registro  ->  Persona  ->  Estudiante
-// ============================================================
 #ifndef ESTUDIANTE_H
 #define ESTUDIANTE_H
 
