@@ -1,10 +1,3 @@
-// ============================================================
-//  Fecha.h  -  una fecha de calendario
-//  Tema 2: constructor con parametros por defecto
-//  Tema 3: funcion amiga (friend) operator<<
-//  Tema 4: metodos static
-//  Tema 8: atributos privados
-// ============================================================
 #ifndef FECHA_H
 #define FECHA_H
 
