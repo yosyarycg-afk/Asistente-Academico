@@ -1,7 +1,3 @@
-// ============================================================
-//  Texto.h  -  utilidades de texto
-//  Tema 4: todo es STATIC, asi se usa sin crear objetos:  Texto::limpiar("hola")
-// ============================================================
 #ifndef TEXTO_H
 #define TEXTO_H
 
