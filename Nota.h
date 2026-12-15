@@ -1,10 +1,3 @@
-// ============================================================
-//  Nota.h  -  una evaluacion de un curso (ej. Parcial, 15, 30%)
-//  Tema 6: HERENCIA (Nota hereda de Registro)
-//  Tema 7: POLIMORFISMO (override de serializar y tipo)
-//  Tema 4: constantes static
-//  Tema 8: atributos privados + setters que validan
-// ============================================================
 #ifndef NOTA_H
 #define NOTA_H
 
