@@ -1,10 +1,3 @@
-// ============================================================
-//  Agenda.h  -  guarda TODOS los datos: estudiante, cursos y tareas
-//  (antes era el struct "Datos")
-//  Tema 3: Almacenamiento es CLASE AMIGA (friend) y puede leer lo privado
-//  Tema 4: MAX_CURSOS y MAX_TAREAS son static
-//  Tema 8: arreglos privados, acceso por metodos
-// ============================================================
 #ifndef AGENDA_H
 #define AGENDA_H
 
