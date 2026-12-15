@@ -1,8 +1,3 @@
-// ============================================================
-//  Registro.h  -  CLASE ABSTRACTA (Tema 5)
-//  Todo lo que se guarda en un archivo de texto "es un Registro".
-//  No se puede crear un Registro directamente: solo sus hijos.
-// ============================================================
 #ifndef REGISTRO_H
 #define REGISTRO_H
 
