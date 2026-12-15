@@ -1,9 +1,3 @@
-// ============================================================
-//  Curso.h  -  un curso con sus notas
-//  Tema 4: MAX_NOTAS es static (una sola copia para todos los cursos)
-//  Tema 6/7: hereda de Registro y sobreescribe sus metodos
-//  Tema 8: el arreglo de notas es PRIVADO; se accede solo por metodos
-// ============================================================
 #ifndef CURSO_H
 #define CURSO_H
 
